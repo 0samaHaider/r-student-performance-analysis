@@ -1,2 +1,1 @@
-# r-student-performance-analysis
-A beginner-friendly R project that analyzes student performance using basic data manipulation and visualizations.
+A beginner-friendly R project that analyzes student performance using basic data manipulation and visualizations. It covers dataset exploration, simple statistics, and charts using base R. Perfect for getting started with R for data analysis.
